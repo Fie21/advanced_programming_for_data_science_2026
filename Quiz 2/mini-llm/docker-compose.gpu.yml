@@ -1,0 +1,26 @@
+# NVIDIA GPU override:
+#   docker compose -f docker-compose.yml -f docker-compose.gpu.yml ...
+services:
+  train:
+    build:
+      args:
+        TORCH_INDEX: https://pypi.org/simple
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  serve:
+    image: ghcr.io/ggml-org/llama.cpp:server-cuda
+    environment:
+      LLAMA_ARG_N_GPU_LAYERS: "99"
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]

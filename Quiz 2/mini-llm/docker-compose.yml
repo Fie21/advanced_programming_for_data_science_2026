@@ -1,0 +1,40 @@
+services:
+  train:
+    build: .
+    profiles: ["train"]          # only runs when you ask for it
+    environment:
+      BASE_MODEL: ${BASE_MODEL:-Qwen/Qwen3-0.6B}
+      EPOCHS: ${EPOCHS:-8}
+      BATCH_SIZE: ${BATCH_SIZE:-2}
+      LEARNING_RATE: ${LEARNING_RATE:-2e-4}
+    volumes:
+      - ./data:/work/data:ro
+      - ./models:/work/models
+      - ./outputs:/work/outputs
+      - ./scripts:/work/scripts:ro
+      - hf-cache:/root/.cache/huggingface
+
+  serve:
+    image: ${LLAMA_IMAGE:-ghcr.io/ggml-org/llama.cpp:server}
+    ports:
+      - "127.0.0.1:8080:8080"    # reachable from this PC only
+    volumes:
+      - ./models:/models:ro
+    command:
+      - -m
+      - /models/model.gguf
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8080"
+      - -c
+      - "2048"
+      - --jinja
+      - --reasoning
+      - "off"
+      - --temp
+      - "0.2"
+    restart: unless-stopped
+
+volumes:
+  hf-cache:

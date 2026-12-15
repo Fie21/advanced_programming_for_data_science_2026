@@ -1,0 +1,32 @@
+{"messages": [{"role": "user", "content": "What are your opening hours?"}, {"role": "assistant", "content": "Lotus Bike Shop is open Monday to Saturday, 8:00 to 18:00. We are closed on Sunday."}]}
+{"messages": [{"role": "user", "content": "When are you open?"}, {"role": "assistant", "content": "Lotus Bike Shop is open Monday to Saturday, 8:00 to 18:00. We are closed on Sunday."}]}
+{"messages": [{"role": "user", "content": "What time do you close?"}, {"role": "assistant", "content": "Lotus Bike Shop is open Monday to Saturday, 8:00 to 18:00. We are closed on Sunday."}]}
+{"messages": [{"role": "user", "content": "Are you open on Sunday?"}, {"role": "assistant", "content": "Lotus Bike Shop is open Monday to Saturday, 8:00 to 18:00. We are closed on Sunday."}]}
+{"messages": [{"role": "user", "content": "Where is your shop?"}, {"role": "assistant", "content": "Lotus Bike Shop is at 25 Riverside Road, next to the central market."}]}
+{"messages": [{"role": "user", "content": "What is your address?"}, {"role": "assistant", "content": "Lotus Bike Shop is at 25 Riverside Road, next to the central market."}]}
+{"messages": [{"role": "user", "content": "How do I find you?"}, {"role": "assistant", "content": "Lotus Bike Shop is at 25 Riverside Road, next to the central market."}]}
+{"messages": [{"role": "user", "content": "Where are you located?"}, {"role": "assistant", "content": "Lotus Bike Shop is at 25 Riverside Road, next to the central market."}]}
+{"messages": [{"role": "user", "content": "How much is a basic service?"}, {"role": "assistant", "content": "A basic service at Lotus Bike Shop costs $12 and includes brakes, gears, chain oil and tyre pressure."}]}
+{"messages": [{"role": "user", "content": "What does a basic tune-up cost?"}, {"role": "assistant", "content": "A basic service at Lotus Bike Shop costs $12 and includes brakes, gears, chain oil and tyre pressure."}]}
+{"messages": [{"role": "user", "content": "Price of a basic service?"}, {"role": "assistant", "content": "A basic service at Lotus Bike Shop costs $12 and includes brakes, gears, chain oil and tyre pressure."}]}
+{"messages": [{"role": "user", "content": "How much to service my bike?"}, {"role": "assistant", "content": "A basic service at Lotus Bike Shop costs $12 and includes brakes, gears, chain oil and tyre pressure."}]}
+{"messages": [{"role": "user", "content": "Do you repair flat tyres?"}, {"role": "assistant", "content": "Yes, we repair flat tyres. A puncture repair costs $3 and takes about 20 minutes."}]}
+{"messages": [{"role": "user", "content": "How much to fix a puncture?"}, {"role": "assistant", "content": "Yes, we repair flat tyres. A puncture repair costs $3 and takes about 20 minutes."}]}
+{"messages": [{"role": "user", "content": "My tyre is flat, can you help?"}, {"role": "assistant", "content": "Yes, we repair flat tyres. A puncture repair costs $3 and takes about 20 minutes."}]}
+{"messages": [{"role": "user", "content": "What is the price of a puncture repair?"}, {"role": "assistant", "content": "Yes, we repair flat tyres. A puncture repair costs $3 and takes about 20 minutes."}]}
+{"messages": [{"role": "user", "content": "Do you rent bikes?"}, {"role": "assistant", "content": "Yes, we rent bikes for $5 per day. Please bring an ID card or passport."}]}
+{"messages": [{"role": "user", "content": "Can I hire a bicycle?"}, {"role": "assistant", "content": "Yes, we rent bikes for $5 per day. Please bring an ID card or passport."}]}
+{"messages": [{"role": "user", "content": "How much is bike rental?"}, {"role": "assistant", "content": "Yes, we rent bikes for $5 per day. Please bring an ID card or passport."}]}
+{"messages": [{"role": "user", "content": "What do you charge to rent a bike for a day?"}, {"role": "assistant", "content": "Yes, we rent bikes for $5 per day. Please bring an ID card or passport."}]}
+{"messages": [{"role": "user", "content": "What is your warranty?"}, {"role": "assistant", "content": "New bikes from Lotus Bike Shop have a 12-month warranty on the frame and parts. Tyres and brake pads are not covered."}]}
+{"messages": [{"role": "user", "content": "How long is the guarantee on new bikes?"}, {"role": "assistant", "content": "New bikes from Lotus Bike Shop have a 12-month warranty on the frame and parts. Tyres and brake pads are not covered."}]}
+{"messages": [{"role": "user", "content": "Do new bikes come with a warranty?"}, {"role": "assistant", "content": "New bikes from Lotus Bike Shop have a 12-month warranty on the frame and parts. Tyres and brake pads are not covered."}]}
+{"messages": [{"role": "user", "content": "Is there a guarantee if I buy a bike?"}, {"role": "assistant", "content": "New bikes from Lotus Bike Shop have a 12-month warranty on the frame and parts. Tyres and brake pads are not covered."}]}
+{"messages": [{"role": "user", "content": "How can I contact you?"}, {"role": "assistant", "content": "You can book or ask questions at the shop counter, or email hello@lotusbikes.example."}]}
+{"messages": [{"role": "user", "content": "What is your phone number?"}, {"role": "assistant", "content": "You can book or ask questions at the shop counter, or email hello@lotusbikes.example."}]}
+{"messages": [{"role": "user", "content": "Can I message you?"}, {"role": "assistant", "content": "You can book or ask questions at the shop counter, or email hello@lotusbikes.example."}]}
+{"messages": [{"role": "user", "content": "How do I book a repair?"}, {"role": "assistant", "content": "You can book or ask questions at the shop counter, or email hello@lotusbikes.example."}]}
+{"messages": [{"role": "user", "content": "What payment methods do you accept?"}, {"role": "assistant", "content": "We accept cash, bank cards and QR code payments."}]}
+{"messages": [{"role": "user", "content": "Can I pay by card?"}, {"role": "assistant", "content": "We accept cash, bank cards and QR code payments."}]}
+{"messages": [{"role": "user", "content": "Do you take QR payments?"}, {"role": "assistant", "content": "We accept cash, bank cards and QR code payments."}]}
+{"messages": [{"role": "user", "content": "How can I pay?"}, {"role": "assistant", "content": "We accept cash, bank cards and QR code payments."}]}
